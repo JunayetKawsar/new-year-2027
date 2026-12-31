@@ -22,13 +22,69 @@
       font-family: 'Poppins', sans-serif;
       background: radial-gradient(ellipse at top, var(--bg2), var(--bg1));
       min-height: 100vh;
+      color: white;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* scroll container */
+    .scroll-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      gap: 2rem;
+    }
+
+    /* hero section */
+    .hero {
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
-      color: white;
-      position: relative;
+      min-height: 60vh;
+      text-align: center;
+      animation: fadeUp 1s ease both;
+    }
+
+    /* scroll container */
+    .scroll-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      gap: 2rem;
+    }
+
+    /* hero section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 60vh;
+      text-align: center;
+      animation: fadeUp 1s ease both;
+    }
+
+    /* section title */
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    /* countdown section */
+    .countdown-section {
+      width: 100%;
+      max-width: 700px;
+      animation: fadeUp 2.2s ease both 1.3s;
     }
 
     /* ---- STARS ---- */
@@ -374,24 +430,29 @@
   <div class="ring" style="width:900px;height:900px;border-color:var(--blue);--rd:7s;top:50%;left:50%;transform:translate(-50%,-50%)"></div>
 
   <!-- Main content -->
-  <div class="container">
-    <p class="year-label">✨ Welcome to ✨</p>
-    <div class="big-year" id="mainYear">2027</div>
-    <p class="happy-new-year">🎉 Happy New Year! 🎉</p>
+  <div class="scroll-container">
+    <!-- Hero section -->
+    <div class="hero">
+      <p class="year-label">✨ Welcome to ✨</p>
+      <div class="big-year" id="mainYear">2027</div>
+      <p class="happy-new-year">🎉 Happy New Year! 🎉</p>
 
-    <div class="divider"></div>
+      <div class="divider"></div>
 
-    <p class="wish-text">
-      May this brand-new year bring you endless joy, good health,<br>
-      unexpected adventures, and every dream you've been chasing. 🌟
-    </p>
+      <p class="wish-text">
+        May this brand-new year bring you endless joy, good health,<br>
+        unexpected adventures, and every dream you've been chasing. 🌟
+      </p>
 
-    <p class="bn-wish" style="margin-top:0.8rem">
-      নতুন বছর তোমার জীবনে আনুক আনন্দ, সুস্বাস্থ্য ও অফুরন্ত সাফল্য 🌸
-    </p>
+      <p class="bn-wish" style="margin-top:0.8rem">
+        নতুন বছর তোমার জীবনে আনুক আনন্দ, সুস্বাস্থ্য ও অফুরন্ত সাফল্য 🌸
+      </p>
+    </div>
 
-    <!-- Countdown to midnight Jan 1 2027 -->
-    <div class="countdown-box" id="countdown">
+    <!-- Countdown section -->
+    <div class="countdown-section">
+      <h3 class="section-title">Countdown to 2027</h3>
+      <div class="countdown-box" id="countdown">
       <div class="time-unit"><span class="time-num" id="cd-d">00</span><span class="time-label">Days</span></div>
       <div class="time-unit"><span class="time-num" id="cd-h">00</span><span class="time-label">Hours</span></div>
       <div class="time-unit"><span class="time-num" id="cd-m">00</span><span class="time-label">Mins</span></div>
@@ -453,6 +514,44 @@
   <div class="toast" id="toast">🔗 Link copied to clipboard!</div>
 
   <script>
+    /* scroll container */
+    .scroll-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      gap: 2rem;
+    }
+
+    /* hero section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 60vh;
+      text-align: center;
+      animation: fadeUp 1s ease both;
+    }
+
+    /* section title */
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--gold);
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    /* countdown section */
+    .countdown-section {
+      width: 100%;
+      max-width: 700px;
+      animation: fadeUp 2.2s ease both 1.3s;
+    }
+
     /* ---- STARS ---- */
     const starsLayer = document.getElementById('starsLayer');
     for (let i = 0; i < 160; i++) {
