@@ -271,6 +271,52 @@
       letter-spacing: 0.05em;
     }
 
+    /* portfolio section */
+    .portfolio-section {
+      margin-top: 2rem;
+      text-align: left;
+      animation: fadeUp 2.8s ease both 1.9s;
+    }
+    .portfolio-section h3 {
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .profile-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 1rem;
+      padding: 1.2rem;
+      margin-bottom: 1rem;
+    }
+    .profile-card h4 {
+      color: var(--gold);
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .profile-card p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.5;
+    }
+    .skills-grid {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-top: 0.8rem;
+    }
+    .skill-tag {
+      background: rgba(255,215,0,0.15);
+      border: 1px solid rgba(255,215,0,0.3);
+      border-radius: 999px;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.75rem;
+      color: var(--gold);
+    }
+
     /* glowing ring */
     .ring {
       position: fixed;
@@ -382,6 +428,23 @@
         <div class="feature-card">
           <div class="feat-icon">📱</div>
           <div class="feat-label">Responsive</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portfolio section -->
+    <div class="portfolio-section">
+      <h3>About the Developer</h3>
+      <div class="profile-card">
+        <h4>👋 Junayet Kawsar</h4>
+        <p>Front-end developer passionate about building beautiful, performant web experiences with vanilla JavaScript and modern CSS. This New Year 2027 celebration page is a showcase of pure HTML, CSS, and JavaScript — no frameworks, no dependencies.</p>
+        <div class="skills-grid">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Responsive Design</span>
+          <span class="skill-tag">CSS Animations</span>
+          <span class="skill-tag">Git & GitHub</span>
         </div>
       </div>
     </div>
