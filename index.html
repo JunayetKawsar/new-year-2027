@@ -201,6 +201,76 @@
     }
     .btn-primary:hover { box-shadow: 0 8px 30px rgba(255,215,0,0.6); }
 
+    /* built with section */
+    .built-with {
+      margin-top: 2.5rem;
+      animation: fadeUp 2.6s ease both 1.7s;
+    }
+    .built-with h3 {
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 0.8rem;
+    }
+    .tech-stack {
+      display: flex;
+      gap: 0.6rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .tech-badge {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.75);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .tech-badge:hover {
+      background: rgba(255,255,255,0.13);
+      border-color: rgba(255,215,0,0.4);
+      color: white;
+    }
+    .tech-badge .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .dot-html { background: #E34F26; }
+    .dot-css  { background: #264DE4; }
+    .dot-js   { background: #F7DF1E; }
+    .dot-github { background: #fff; }
+
+    /* features row */
+    .features {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin-top: 1.2rem;
+      flex-wrap: wrap;
+    }
+    .feature-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 0.8rem;
+      padding: 0.7rem 1rem;
+      min-width: 120px;
+      text-align: center;
+    }
+    .feature-card .feat-icon { font-size: 1.3rem; }
+    .feature-card .feat-label {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.5);
+      margin-top: 0.3rem;
+      letter-spacing: 0.05em;
+    }
+
     /* glowing ring */
     .ring {
       position: fixed;
@@ -285,6 +355,35 @@
     <div class="btn-row">
       <button class="btn btn-primary" onclick="launchFireworks()">🎆 Launch Fireworks!</button>
       <button class="btn btn-secondary" onclick="shareWish()">💌 Share Wish</button>
+    </div>
+
+    <!-- Built with tech stack -->
+    <div class="built-with">
+      <h3>Built with</h3>
+      <div class="tech-stack">
+        <span class="tech-badge"><span class="dot dot-html"></span>HTML5</span>
+        <span class="tech-badge"><span class="dot dot-css"></span>CSS3</span>
+        <span class="tech-badge"><span class="dot dot-js"></span>Vanilla JS</span>
+        <span class="tech-badge"><span class="dot dot-github"></span>GitHub Pages</span>
+      </div>
+      <div class="features">
+        <div class="feature-card">
+          <div class="feat-icon">🎆</div>
+          <div class="feat-label">Canvas Fireworks</div>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">⏱️</div>
+          <div class="feat-label">Live Countdown</div>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">✨</div>
+          <div class="feat-label">CSS Animations</div>
+        </div>
+        <div class="feature-card">
+          <div class="feat-icon">📱</div>
+          <div class="feat-label">Responsive</div>
+        </div>
+      </div>
     </div>
   </div>
 
